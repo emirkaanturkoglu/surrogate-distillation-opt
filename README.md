@@ -1,6 +1,6 @@
 # Surrogate-Assisted Distillation Optimization
 
-Live app: [Streamlit Cloud](LIVE_APP_URL)
+Live app: [Streamlit Cloud](https://surrogate-distillation-opt.streamlit.app/)
 
 This repository implements a stage-by-stage Methanol-Water distillation simulator in Python, trains surrogate models on Latin Hypercube samples of its operating space, and runs NSGA-II to find the energy-purity Pareto front. Every optimal operating point returned by the optimizer is re-evaluated on the original stage-by-stage solver to check convergence, constraint satisfaction, and prediction error.
 
