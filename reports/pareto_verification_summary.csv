@@ -1,0 +1,5 @@
+KPI,MAE,Max_Abs_Err,Mean_Rel_Err_pct
+"Reboiler Duty, Q_R (MW)",0.003807,0.022836,0.384
+"Distillate Purity, x_D (mol frac)",0.000752,0.003787,0.0772
+Methanol Recovery (-),0.00072,0.003697,0.0798
+Flooding Factor (-),0.001632,0.005344,0.4641

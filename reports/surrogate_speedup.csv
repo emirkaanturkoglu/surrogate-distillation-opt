@@ -1,0 +1,5 @@
+Model,Rigorous_ms_per_eval,Single_ms_per_eval,Batch1000_ms_per_eval,Speedup_Single,Speedup_Batch1000
+GPR (Matérn 5/2),45.153,1.0004,0.0475,45.1,950.6
+XGBoost,45.153,1.1805,0.00655,38.3,6896.5
+LightGBM,45.153,4.478,0.03224,10.1,1400.4
+MLP (Neural Net),45.153,1.4203,0.00442,31.8,10226.2
